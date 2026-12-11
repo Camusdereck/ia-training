@@ -3,14 +3,13 @@ budgets = ["150000", "300000", "75000", "500000", "1 000 000"]
 total = 0
 
 for budget in budgets:
-    budget.replace(" ", "")
-    int(budget)
-    total.append(budget)
+    budget = budget.replace(" ", "")
+    
+    total += int(budget)
 
-total_budgets = sum(total)
 
-budget_moyen = total / len(budgets)
+budget_moyen = int(total / len(budgets))
 
-print(total_budgets)
-print(budget_moyen)
+print(f"Total du budget :  {total} FCFA")
+print(f"Budget moyen : {budget_moyen} FCFA")
 
