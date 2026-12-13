@@ -15,7 +15,7 @@ for commande in commandes:
     commande["montant"] = int(commande["montant"])
     
     if commande["montant"] >= 5000 :
-         Grosses_commandes += commande["montant"]
+         Grosses_commandes += 1
     
     
     
@@ -26,7 +26,7 @@ for commande in commandes:
     somme += commande["montant"]
 
 print(f"Total du jour : {somme} FCFA")
-print(f"Livraison : {livraison}")
+print(f"Livraisons : {livraison}")
 print(f"Grosses commandes : {Grosses_commandes}")
     
     
