@@ -4,10 +4,10 @@ prospects = [
     {"nom": "Awa", "entreprise": "Maquis Chez Tantie", "budget": "80 000"},
 ]
 
-with open("solutions/jour-05/relances.txt", "w", encoding="utf-8 ") as fichier:
+with open("solutions/jour-05/relances.txt", "w", encoding="utf-8") as fichier:
     for prospect in prospects :
         budget = int(prospect["budget"].replace(" ", ""))
-        message = (f"Bonjour {prospect['nom']}, suite à notre échange pour {prospect['entreprise']} budget {prospect['budget']} FCFA, je vous propose un appel cette semaine.")
+        message = (f"Bonjour {prospect['nom']}, suite à notre échange pour {prospect['entreprise']} (budget {budget} FCFA), je vous propose un appel cette semaine.")
         fichier.write(message  + "\n")
 
 print(f"{len(prospects)} messages écrits dans relances.txt")
